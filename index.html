@@ -3,167 +3,379 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Portfolio of Gaurav Patil, a .NET MAUI and Xamarin software developer building reliable, offline-first mobile applications." />
-    <meta name="theme-color" content="#050914" />
-    <title>Gaurav Patil | Mobile Application Developer</title>
+    <meta name="description" content="Portfolio of Gaurav Patil, a Mobile Application Developer with 4.7+ years of experience in .NET MAUI, MAUI Blazor, and Xamarin.Forms." />
+    <meta name="theme-color" content="#060b14" />
+    <title>Gaurav Patil | Mobile Application Developer (.NET MAUI &amp; Xamarin)</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=tech-mobile-v6" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css?v=2026-redesign" />
     <script src="script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
+
     <header class="site-header">
-      <a class="brand" href="#home" aria-label="Gaurav Patil, home"><span class="brand-mark">GP</span><span class="brand-text">Gaurav Patil</span></a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><span class="sr-only">Open navigation</span></button>
+      <a class="brand" href="#home" aria-label="Gaurav Patil, home">
+        <span class="brand-mark">GP</span>
+        <span class="brand-text">Gaurav Patil</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Open navigation</span>
+      </button>
       <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-        <a href="#about">About</a><a href="#experience">Experience</a><a href="#applications">Applications</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a class="nav-resume" href="Gaurav_Patil_Software_Developer.pdf?v=resume-20261025" download>Resume <span aria-hidden="true">↓</span></a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#applications">Applications</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-resume" href="Gaurav%20Patil.pdf" download>Resume <span aria-hidden="true">↓</span></a>
       </nav>
     </header>
 
     <main id="main">
+      <!-- HERO -->
       <section id="home" class="hero section-shell">
         <div class="hero-copy reveal">
-          <p class="eyebrow"><span></span> Mobile systems · .NET MAUI · Xamarin</p>
-          <h1>I build mobile apps that work in the <span>real world.</span></h1>
-          <p class="hero-summary">I’m Gaurav Patil, a software developer focused on .NET MAUI and Xamarin. I create reliable, offline-first Android and iOS applications for field teams and enterprise workflows.</p>
+          <p class="eyebrow"><span class="pulse-dot"></span> Open to .NET MAUI &amp; Mobile Engineering Roles</p>
+          <h1>Building <span>offline-first</span> mobile apps for the real world.</h1>
+          <p class="hero-summary">
+            I’m <strong>Gaurav Patil</strong>, a Mobile Application Developer with <strong>4.7+ years of experience</strong> building, migrating, and deploying cross-platform Android and iOS applications using <strong>.NET MAUI</strong>, <strong>MAUI Blazor</strong>, and <strong>Xamarin.Forms</strong>.
+          </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
-            <a class="button button-secondary" href="Gaurav_Patil_Software_Developer.pdf?v=resume-20261025" download>Download resume <span aria-hidden="true">↓</span></a>
+            <a class="button button-primary" href="#applications">View my work <span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="Gaurav%20Patil.pdf" download>Download Resume (PDF) <span aria-hidden="true">↓</span></a>
           </div>
-          <div class="tech-line" aria-label="Core mobile technologies"><span>C#</span><span>XAML</span><span>MVVM</span><span>SQLite</span><span>REST APIs</span></div>
+          <div class="tech-line" aria-label="Core technologies">
+            <span>.NET MAUI</span>
+            <span>MAUI Blazor</span>
+            <span>Xamarin.Forms</span>
+            <span>C# &amp; XAML</span>
+            <span>SQLite</span>
+            <span>Bluetooth / BLE</span>
+            <span>REST APIs</span>
+          </div>
           <dl class="hero-stats" aria-label="Career highlights">
-            <div><dt>4+</dt><dd>Years building mobile apps</dd></div>
-            <div><dt>2</dt><dd>Cross-platform frameworks</dd></div>
-            <div><dt>End-to-end</dt><dd>Build, test and release ownership</dd></div>
+            <div><dt>4.7+</dt><dd>Years in mobile app development</dd></div>
+            <div><dt>1 + 3</dt><dd>Greenfield app &amp; legacy migrations</dd></div>
+            <div><dt>End-to-End</dt><dd>Hardware, offline sync &amp; Play Store</dd></div>
           </dl>
         </div>
+
         <div class="hero-visual reveal">
           <div class="portrait-frame">
             <img src="gp1.jpg" alt="Gaurav Patil" width="720" height="900" />
-            <div class="portrait-label"><span class="status-dot"></span>Pune, India</div>
+            <div class="portrait-label"><span class="status-dot"></span> Pune, Maharashtra, India</div>
           </div>
-          <div class="code-card" aria-hidden="true"><div class="code-card-top"><span></span><span></span><span></span><b>mobile_app.cs</b></div><code><i>public</i> MobileApp Build() =&gt;<br />&nbsp;&nbsp;Reliable.OfflineFirst();</code></div>
+          <div class="code-card" aria-hidden="true">
+            <div class="code-card-top"><span></span><span></span><span></span><b>MobileArchitecture.cs</b></div>
+            <code>
+              <i>public</i> async Task SyncAsync()<br />
+              {<br />
+              &nbsp;&nbsp;<i>await</i> _sqlite.SaveAtomicAsync();<br />
+              &nbsp;&nbsp;<i>await</i> _api.PushWhenOnlineAsync();<br />
+              }
+            </code>
+          </div>
         </div>
       </section>
 
+      <!-- ABOUT & SKILLS -->
       <section id="about" class="about section-shell section-block">
-        <div class="section-heading reveal"><p class="section-index">01 / ABOUT</p><h2>Engineering for the moments when connectivity is not guaranteed.</h2></div>
+        <div class="section-heading reveal">
+          <p class="section-index">01 / SUMMARY &amp; SKILLS</p>
+          <h2>Engineered for field reliability, hardware integration, and scale.</h2>
+        </div>
         <div class="about-grid reveal">
-          <p class="about-lead">My work sits at the intersection of clean mobile experiences and dependable field operations.</p>
+          <p class="about-lead">From greenfield .NET MAUI Blazor architecture to stabilizing legacy Xamarin apps in production.</p>
           <div class="about-copy">
-            <p>I develop cross-platform mobile applications using C#, XAML, MVVM, .NET MAUI and Xamarin.Forms. My focus is on responsive interfaces, robust REST API integration, offline storage and background synchronization.</p>
-            <p>I have led Xamarin-to-.NET MAUI migration work, implemented high-speed barcode and HID scanning, and managed production releases through the Google Play Console.</p>
+            <p>I specialize in architecting standalone cross-platform applications and migrating legacy Xamarin.Forms/Android codebases to modern .NET MAUI. My work emphasizes clean MVVM separation, custom handlers, transactional SQLite offline sync, and resilient lifecycle validation.</p>
+            <p>Beyond UI and APIs, I integrate real-world hardware—including Bluetooth/BLE weighing scales, high-speed HID barcode scanners, and ESP32 microcontrollers—paired with multi-factor authentication (WhatsApp OTP and biometric fingerprint login) and full Google Play Console release ownership.</p>
           </div>
         </div>
+
         <div class="skills-grid reveal" aria-label="Technical skills">
-          <article><p class="skill-number">01</p><h3>Mobile</h3><p>.NET MAUI · Xamarin.Forms · Android · iOS</p></article>
-          <article><p class="skill-number">02</p><h3>Architecture</h3><p>C# · XAML · MVVM · Custom controls</p></article>
-          <article><p class="skill-number">03</p><h3>Data</h3><p>REST APIs · JSON · SQLite · Offline sync</p></article>
-          <article><p class="skill-number">04</p><h3>Delivery</h3><p>Visual Studio · Git · Postman · Play Console</p></article>
+          <article>
+            <p class="skill-number">01</p>
+            <h3>Frameworks &amp; Languages</h3>
+            <p>.NET MAUI · .NET MAUI Blazor · Xamarin.Forms · C# · XAML · MVVM · Custom Handlers &amp; Renderers</p>
+          </article>
+          <article>
+            <p class="skill-number">02</p>
+            <h3>Data &amp; Offline Sync</h3>
+            <p>SQLite · Local Databases · Offline-First Sync Patterns · Transactional Master-Data Replacement · REST APIs · JSON</p>
+          </article>
+          <article>
+            <p class="skill-number">03</p>
+            <h3>Hardware &amp; Security</h3>
+            <p>Bluetooth / BLE Weighing Scales · Barcode / HID Scanners · ESP32 IoT · WhatsApp Two-Step OTP · Biometric Login</p>
+          </article>
+          <article>
+            <p class="skill-number">04</p>
+            <h3>UI, Tools &amp; DevOps</h3>
+            <p>Adaptive UI · Custom Controls · Google Play Console (APK/AAB, Staged Rollouts, Hotfixes) · Visual Studio · Git · Postman · Firebase</p>
+          </article>
         </div>
       </section>
 
+      <!-- EXPERIENCE -->
       <section id="experience" class="section-shell section-block">
-        <div class="section-heading reveal"><p class="section-index">02 / EXPERIENCE</p><h2>From product requirements to production releases.</h2></div>
+        <div class="section-heading reveal">
+          <p class="section-index">02 / WORK EXPERIENCE</p>
+          <h2>From requirements and hardware streams to Play Store rollouts.</h2>
+        </div>
+
         <div class="timeline reveal">
           <article class="timeline-item">
-            <div class="timeline-meta"><p>DEC 2023 — PRESENT</p><span>Pune, India</span></div>
+            <div class="timeline-meta">
+              <p>DEC 2023 — PRESENT</p>
+              <span>Pune, India</span>
+            </div>
             <div class="timeline-content">
-              <p class="company">Venkateswara Hatcheries Private Limited</p><h3>Software Developer — Xamarin &amp; .NET MAUI</h3>
-              <ul><li>Delivered an end-to-end Farm Management application for real-time field operations.</li><li>Implemented two-step authentication for an industrial application using password-based sign-in followed by a one-time verification code delivered through WhatsApp.</li><li>Led legacy Xamarin-to-.NET MAUI migration and refactored XAML and platform-specific code.</li><li>Built offline-first workflows, barcode and HID scanning, validation, and background sync.</li><li>Owned Google Play Console builds, testing, staged deployment, production releases and hotfixes.</li><li>Implemented application version checks and mandatory-update handling so field users remain on the latest supported production release.</li></ul>
+              <p class="company">Venkateswara Hatcheries Private Limited</p>
+              <h3>Software Developer — Xamarin &amp; .NET MAUI</h3>
+              <ul>
+                <li><strong>Greenfield App Delivery (BW Uniformity):</strong> Architected and delivered an end-to-end .NET MAUI Blazor field application with responsive workflows, lifecycle validation, and two-step password-plus-OTP authentication via WhatsApp.</li>
+                <li><strong>Legacy-to-.NET MAUI Migrations:</strong> Led the migration and stabilization of 3 legacy Xamarin applications (<em>Parent Production</em>, <em>CBF</em>, <em>Delivery Challan</em>) to .NET MAUI, refactoring XAML, custom handlers, and platform-specific code for current Android API targets.</li>
+                <li><strong>Hardware &amp; Real-Time Data Capture:</strong> Integrated Bluetooth-enabled weighing scales and high-speed barcode/HID scanners using asynchronous background streams with duplicate prevention and validation rules so the UI never blocks.</li>
+                <li><strong>Offline-First SQLite Architecture:</strong> Engineered division-scoped SQLite storage, atomic download/upload handling, transactional master-data replacement, and automatic REST API sync during intermittent network connectivity.</li>
+                <li><strong>Adaptive UI &amp; Release Ownership:</strong> Built responsive layouts across varied Android screen sizes and owned Google Play Console deployments (APK/AAB builds, staged rollouts, mandatory updates, and production hotfixes).</li>
+              </ul>
             </div>
           </article>
+
           <article class="timeline-item">
-            <div class="timeline-meta"><p>MAY 2022 — NOV 2023</p><span>Pune, India</span></div>
+            <div class="timeline-meta">
+              <p>MAY 2022 — NOV 2023</p>
+              <span>Pune, India</span>
+            </div>
             <div class="timeline-content">
-              <p class="company">WAi Technologies</p><h3>Software Developer — Xamarin</h3>
-              <ul><li>Developed cross-platform Android and iOS applications using Xamarin.Forms.</li><li>Applied MVVM, data binding and adaptive layouts across varied device sizes.</li><li>Built interactive interfaces and integrated REST APIs for real-time data updates.</li><li>Partnered with backend and QA teams to deliver stable production releases.</li></ul>
+              <p class="company">WAi Technologies</p>
+              <h3>Software Developer — Xamarin</h3>
+              <ul>
+                <li>Developed and maintained cross-platform Android and iOS applications using Xamarin.Forms, C#, XAML, and clean MVVM architecture with strong data binding.</li>
+                <li>Built interactive, adaptive UIs using CollectionView, CarouselView, FlexLayout, Grid, and reusable custom controls.</li>
+                <li>Integrated RESTful APIs for real-time data updates and collaborated with backend and QA teams to resolve defects and deliver stable production releases.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <p>NOV 2021 — MAY 2022</p>
+              <span>Pune, India</span>
+            </div>
+            <div class="timeline-content">
+              <p class="company">WAi Technologies</p>
+              <h3>Xamarin &amp; REST API Development Intern</h3>
+              <ul>
+                <li>Developed cross-platform XAML views, integrated REST APIs, and supported application testing prior to transitioning into a full-time developer role.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <p>JAN 2020 — FEB 2020</p>
+              <span>Pune, India</span>
+            </div>
+            <div class="timeline-content">
+              <p class="company">Infinity Automation Systems Private Limited</p>
+              <h3>Java &amp; SQL Intern</h3>
+              <ul>
+                <li>Worked on core Java modules, SQL query writing, and relational database operations.</li>
+              </ul>
             </div>
           </article>
         </div>
       </section>
 
+      <!-- ENTERPRISE APPLICATIONS -->
       <section id="applications" class="migration section-shell section-block">
-        <div class="section-heading reveal"><p class="section-index">03 / ENTERPRISE MOBILE APPLICATIONS</p><h2>One application built from scratch. Three legacy products modernized.</h2></div>
+        <div class="section-heading reveal">
+          <p class="section-index">03 / ENTERPRISE MOBILE APPLICATIONS</p>
+          <h2>One application built from scratch. Three legacy products modernized.</h2>
+        </div>
+
         <div class="migration-intro reveal">
-          <div><span class="work-label">PROFESSIONAL EXPERIENCE</span><h3>Venkateswara Hatcheries Private Limited</h3></div>
-          <p>A confidentiality-safe summary of my standalone development and migration work. It focuses on engineering responsibilities and outcomes while intentionally excluding credentials, internal endpoints, device identifiers, customer records and operational data.</p>
+          <div>
+            <span class="work-label">CONFIDENTIALITY-SAFE SUMMARY</span>
+            <h3>Venkateswara Hatcheries Private Limited</h3>
+          </div>
+          <p>Focused on engineering architecture, hardware integration, and production outcomes while intentionally excluding credentials, internal endpoints, device identifiers, customer records, and operational data.</p>
         </div>
 
         <div class="migration-grid reveal">
-          <article><span>01 · FRESH DEVELOPMENT</span><h3>BW Uniformity</h3><p>Designed and developed this standalone .NET MAUI Blazor application from scratch for field devices, including a password-and-OTP authentication flow and keyboard-stable screens across different mobile sizes.</p><ul><li>Independent application architecture and development</li><li>Two-step sign-in with WhatsApp-delivered OTP</li><li>Responsive login, verification and version-update UI</li></ul></article>
-          <article><span>02 · MIGRATION</span><h3>Parent Production</h3><p>Migrated and strengthened an offline-first production workflow with safer local persistence, transactional master replacement and resilient synchronization.</p><ul><li>Division-scoped master data in SQLite</li><li>Atomic download and upload handling</li><li>Lifecycle-aware version checks and zone-wise QA</li></ul></article>
-          <article><span>03 · MIGRATION</span><h3>CBF</h3><p>Migrated and stabilized a legacy field workflow in .NET MAUI while preserving valid local state through temporary connectivity and service failures.</p><ul><li>Reliable master-data refresh and upload</li><li>Lifecycle-aware device and version validation</li><li>Mandatory Play Store update flow</li></ul></article>
-          <article><span>04 · MIGRATION</span><h3>Delivery Challan</h3><p>Migrated the Android application and modernized its release pipeline, resolving build, resource and packaging issues for current devices.</p><ul><li>Debug APK and release AAB configuration</li><li>Google Play production deployment</li><li>Physical-device install and launch validation</li></ul></article>
+          <article data-mark="01">
+            <span>01 · FRESH DEVELOPMENT</span>
+            <h3>BW Uniformity</h3>
+            <p>Standalone .NET MAUI Blazor application built from scratch for field devices with password-plus-WhatsApp OTP authentication and keyboard-stable screens across mobile sizes.</p>
+            <ul>
+              <li>Independent architecture &amp; end-to-end delivery</li>
+              <li>Two-step sign-in with WhatsApp-delivered OTP</li>
+              <li>Responsive login, verification &amp; version-update UI</li>
+            </ul>
+          </article>
+          <article data-mark="02">
+            <span>02 · MIGRATION</span>
+            <h3>Parent Production</h3>
+            <p>Migrated and strengthened an offline-first production workflow with safer local persistence, transactional master replacement, and resilient background sync.</p>
+            <ul>
+              <li>Division-scoped master data in SQLite</li>
+              <li>Atomic download and upload handling</li>
+              <li>Lifecycle-aware version checks &amp; zone-wise QA</li>
+            </ul>
+          </article>
+          <article data-mark="03">
+            <span>03 · MIGRATION</span>
+            <h3>CBF</h3>
+            <p>Migrated and stabilized a legacy field workflow in .NET MAUI while preserving valid local state through temporary connectivity and service failures.</p>
+            <ul>
+              <li>Reliable master-data refresh and upload</li>
+              <li>Lifecycle-aware device and version validation</li>
+              <li>Mandatory Play Store update enforcement</li>
+            </ul>
+          </article>
+          <article data-mark="04">
+            <span>04 · MIGRATION</span>
+            <h3>Delivery Challan</h3>
+            <p>Migrated the Android application and modernized its release pipeline, resolving build, resource, and packaging issues for current target Android APIs.</p>
+            <ul>
+              <li>Separated debug APK &amp; release AAB configs</li>
+              <li>Google Play Console production deployment</li>
+              <li>Physical-device install &amp; launch validation</li>
+            </ul>
+          </article>
         </div>
 
         <div class="migration-story reveal">
           <div class="migration-copy">
-            <p class="section-index">DEVELOPMENT &amp; MIGRATION CHALLENGES</p>
-            <h3>Build a new product while safely modernizing established workflows.</h3>
-            <p>BW Uniformity required fresh standalone architecture and development. CBF, Parent Production and Delivery Challan required careful migration so familiar workflows remained stable while local data, connectivity handling, lifecycle behavior and Android releases became more reliable.</p>
-            <div class="outcome-list"><span>Offline data protected</span><span>Safer synchronization</span><span>Play Store rollout</span><span>Supported versions enforced</span></div>
+            <p class="section-index">ENGINEERING OUTCOMES</p>
+            <h3>Built for zero data loss in low-connectivity field environments.</h3>
+            <p>Every workflow prioritizes local data integrity, non-blocking asynchronous hardware streaming, and safe upgrade paths so field teams stay productive on supported production builds.</p>
+            <div class="outcome-list">
+              <span>Offline data protected</span>
+              <span>Atomic SQLite sync</span>
+              <span>Play Store rollout</span>
+              <span>Supported versions enforced</span>
+            </div>
           </div>
-          <div class="migration-gallery" aria-label="Enterprise application screens with confidential data excluded">
-            <figure class="migration-shot"><div class="device-shell"><span class="device-speaker" aria-hidden="true"></span><img src="assets/bw-uniformity-otp.png" alt="BW Uniformity one-time password verification screen" loading="lazy" width="1080" height="2400" /></div><figcaption><strong>BW Uniformity</strong><span>Secure OTP verification flow</span></figcaption></figure>
-            <figure class="migration-shot migration-shot-offset"><div class="device-shell"><span class="device-speaker" aria-hidden="true"></span><img src="assets/delivery-challan-active.png" alt="Delivery Challan active document workflow screen" loading="lazy" width="720" height="1600" /></div><figcaption><strong>Delivery Challan</strong><span>Responsive field document workflow</span></figcaption></figure>
+          <div class="migration-gallery" aria-label="Enterprise application screens">
+            <figure class="migration-shot">
+              <div class="device-shell">
+                <span class="device-speaker" aria-hidden="true"></span>
+                <img src="assets/bw-uniformity-otp.png" alt="BW Uniformity one-time password verification screen" loading="lazy" width="1080" height="2400" />
+              </div>
+              <figcaption><strong>BW Uniformity</strong><span>Secure WhatsApp OTP verification flow</span></figcaption>
+            </figure>
+            <figure class="migration-shot migration-shot-offset">
+              <div class="device-shell">
+                <span class="device-speaker" aria-hidden="true"></span>
+                <img src="assets/delivery-challan-active.png" alt="Delivery Challan active document workflow screen" loading="lazy" width="720" height="1600" />
+              </div>
+              <figcaption><strong>Delivery Challan</strong><span>Responsive field document workflow</span></figcaption>
+            </figure>
           </div>
         </div>
       </section>
 
+      <!-- PROJECTS -->
       <section id="projects" class="projects section-shell section-block">
-        <div class="section-heading reveal"><p class="section-index">04 / SELECTED WORK</p><h2>Mobile products designed around real operational needs.</h2></div>
+        <div class="section-heading reveal">
+          <p class="section-index">04 / KEY PROJECTS</p>
+          <h2>Mobile products designed around real operational needs.</h2>
+        </div>
+
         <div class="project-grid">
           <article class="project-card project-card-featured reveal">
-            <div class="project-topline"><span>SELF-BUILT POC · PERSONAL PROJECT</span><span>01</span></div>
-            <div><h3>Digital Farm</h3><p>A self-built proof of concept inspired by real industrial farm operations. I designed the mobile application to bring farm details, controller health, three-phase electrical readings, live weather, ESP32 connectivity and remote motor controls into one workflow.</p></div>
-            <ul class="tag-list" aria-label="Technologies used"><li>.NET MAUI</li><li>ESP32</li><li>REST APIs</li><li>Farm operations</li><li>Realtime monitoring</li></ul>
+            <div class="project-topline"><span>SELF-BUILT POC · IOT &amp; MOBILE</span><span>01</span></div>
+            <div>
+              <h3>Digital Farm</h3>
+              <p>An independently built end-to-end proof of concept inspired by industrial farm operations. Brings farm details, controller health, three-phase electrical readings, live weather tracking, ESP32 microcontroller connectivity, offline controller safeguards, and remote motor controls into one mobile workflow.</p>
+            </div>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>.NET MAUI</li><li>ESP32</li><li>REST APIs</li><li>IoT Monitoring</li><li>Remote Control</li>
+            </ul>
           </article>
+
           <article class="project-card reveal">
             <div class="project-topline"><span>ENTERPRISE HR</span><span>02</span></div>
-            <div><h3>HRMS Mobile App</h3><p>An employee self-service solution with secure API integration, role-based access and responsive mobile workflows.</p></div>
-            <ul class="tag-list" aria-label="Technologies used"><li>Xamarin</li><li>MVVM</li><li>C#</li><li>XAML</li></ul>
+            <div>
+              <h3>HRMS Mobile App</h3>
+              <p>A cross-platform employee self-service solution built with Xamarin, featuring secure REST API integration, role-based access control, and responsive mobile workflows.</p>
+            </div>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>Xamarin</li><li>MVVM</li><li>C#</li><li>XAML</li>
+            </ul>
           </article>
         </div>
 
         <div class="device-showcase reveal">
           <div class="device-showcase-copy">
             <p class="section-index">SELF-BUILT POC · PRODUCT SCREENS</p>
-            <h3>Digital Farm, my independently built proof of concept.</h3>
-            <p>Built around practical farm workflows, this POC presents farm and controller details, electrical readings, live weather, remote motor controls and controller-offline safeguards.</p>
+            <h3>Digital Farm, built independently from concept to device.</h3>
+            <p>Designed around practical farm workflows with secure login, controller status monitoring, electrical readings, live weather, and offline safeguards.</p>
           </div>
           <div class="device-gallery" aria-label="Digital Farm application screenshots">
             <figure class="device-shot device-shot-login">
-              <div class="device-shell"><span class="device-speaker" aria-hidden="true"></span><img src="assets/digital-farm-login.png" alt="Digital Farm secure mobile login screen" loading="lazy" width="840" height="1867" /></div>
+              <div class="device-shell">
+                <span class="device-speaker" aria-hidden="true"></span>
+                <img src="assets/digital-farm-login.png" alt="Digital Farm secure mobile login screen" loading="lazy" width="840" height="1867" />
+              </div>
               <figcaption><strong>Secure sign-in</strong><span>Mobile number and password access</span></figcaption>
             </figure>
             <figure class="device-shot device-shot-dashboard">
-              <div class="device-shell"><span class="device-speaker" aria-hidden="true"></span><img src="assets/digital-farm-dashboard.png" alt="Digital Farm controller and live weather dashboard" loading="lazy" width="840" height="1867" /></div>
-              <figcaption><strong>Industrial farm workflow</strong><span>Farm details, controller status, readings and remote controls</span></figcaption>
+              <div class="device-shell">
+                <span class="device-speaker" aria-hidden="true"></span>
+                <img src="assets/digital-farm-dashboard.png" alt="Digital Farm controller and live weather dashboard" loading="lazy" width="840" height="1867" />
+              </div>
+              <figcaption><strong>Industrial farm workflow</strong><span>Controller status, readings &amp; remote controls</span></figcaption>
             </figure>
           </div>
         </div>
       </section>
 
+      <!-- CREDENTIALS -->
       <section class="credentials section-shell section-block">
-        <div class="credential-card reveal"><p class="section-index">EDUCATION</p><h3>Bachelor of Engineering</h3><p>Information Technology</p><span>Pravara Rural Engineering College, Loni · 70.80%</span></div>
-        <div class="credential-card reveal"><p class="section-index">CERTIFICATION</p><h3>Microsoft Azure Fundamentals</h3><p>AZ-900</p><span>Cloud concepts, Azure services and governance fundamentals</span></div>
+        <div class="credential-card reveal">
+          <p class="section-index">EDUCATION</p>
+          <h3>Bachelor of Engineering (B.E.)</h3>
+          <p>Information Technology</p>
+          <span>Pravara Rural Engineering College, Loni · 2016 – 2021 · Aggregate: 70.80%</span>
+        </div>
+        <div class="credential-card reveal">
+          <p class="section-index">CERTIFICATION</p>
+          <h3>Microsoft Azure Fundamentals</h3>
+          <p>AZ-900</p>
+          <span>Cloud concepts, Azure services, and governance fundamentals</span>
+        </div>
+        <div class="credential-card reveal">
+          <p class="section-index">LANGUAGES</p>
+          <h3>Multilingual</h3>
+          <p>Fluent Communication</p>
+          <span>English · Hindi · Marathi</span>
+        </div>
       </section>
 
+      <!-- CONTACT -->
       <section id="contact" class="contact section-shell section-block reveal">
-        <p class="section-index">05 / CONTACT</p><h2>Let’s build something that works everywhere.</h2>
-        <p>Have a mobile app opportunity or a product problem worth solving? I’d be glad to talk.</p>
+        <p class="section-index">05 / CONTACT</p>
+        <h2>Let’s build something that works everywhere.</h2>
+        <p>Looking for a .NET MAUI / Xamarin developer or have a mobile architecture problem to solve? Reach out directly.</p>
         <div class="contact-links">
-          <a href="mailto:gpatil.dev1@gmail.com">gpatil.dev1@gmail.com <span aria-hidden="true">↗</span></a>
+          <a href="mailto:devgaurav.patil@gmail.com">devgaurav.patil@gmail.com <span aria-hidden="true">↗</span></a>
+          <a href="tel:+919595402012">+91 95954 02012 <span aria-hidden="true">↗</span></a>
           <a href="https://www.linkedin.com/in/gaurav-patil-b6bb96187/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
           <a href="https://github.com/gpatildev" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-          <a href="Gaurav_Patil_Software_Developer.pdf?v=resume-20261025" download>Download resume <span aria-hidden="true">↓</span></a>
+          <a class="contact-resume" href="Gaurav%20Patil.pdf" download>Download Resume <span aria-hidden="true">↓</span></a>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer section-shell"><p>© <span id="year"></span> Gaurav Patil</p><p>Mobile engineering · Pune, India</p></footer>
+    <footer class="site-footer section-shell">
+      <p>© <span id="year"></span> Gaurav Patil</p>
+      <p>Mobile Engineering · .NET MAUI &amp; Xamarin · Pune, India</p>
+    </footer>
   </body>
 </html>
